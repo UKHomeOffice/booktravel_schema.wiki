@@ -17,7 +17,7 @@ ssh -T github.com-UKHomeOffice
 </pre></code> 
 You should get a "Hi {yourusername}..." response telling you that you've successfully authenticated but GitHub doesn't provide shell access. If you don't see this then there's a problem for you to fix before you can continue!
 
-* Now you can git clone the repository, and your Home Office key will be used automatically for all git access to the host.
+* Now you can git clone the repository, and your Home Office key will be used by ssh by matching the hostname with the section you have just added to the .ssh/config file.
 
 * After you have cloned the repository, you need to amend the config of this repository with the following commands. Make sure you are in the repository and then:
 <code><pre>
